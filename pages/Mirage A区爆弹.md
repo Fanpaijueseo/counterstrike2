@@ -95,7 +95,6 @@ public:: true
 			- ![image.png](../assets/image_1787388046730_0.png)
 -
 - # 闪光弹
-  collapsed:: true
 	- ## 改良灯柱闪（白跳台）
 	  collapsed:: true
 		- 投掷：左键直接丢
@@ -124,11 +123,10 @@ public:: true
 			-
 	-
 	- ## 清理A1里侧近点
-	  collapsed:: true
 		- 投掷：左键跳投
 		- 站位：墙壁和木栏之间再多出一个木栏的距离
 		- 描点：三角光斑下端
-			- ![image.png](../assets/image_1786372180670_0.png)
+			- ![image.png](../assets/image_1796636899201_0.png)
 			-
 		-
 -

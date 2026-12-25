@@ -41,6 +41,7 @@ public:: true
 		- 描点：灯泡顶端向右上角拉到房檐下面平齐
 -
 - # 石板前一点多爆
+  collapsed:: true
 	- ## 警家花坛烟
 	  collapsed:: true
 		- 投掷：左键直接丢
@@ -237,6 +238,7 @@ public:: true
 	  collapsed:: true
 		- 投掷：W+双键跳投
 		- 描点：左上角第一个瓦片和第二个瓦片中间
+		  collapsed:: true
 			- ![image.png](../assets/image_1795489006119_0.png)
 			-
 -

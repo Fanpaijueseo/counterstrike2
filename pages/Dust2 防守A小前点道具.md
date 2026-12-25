@@ -1,7 +1,6 @@
 public:: true
 
 - # 燃烧弹/手雷
-  collapsed:: true
 	- ## B1火
 	  collapsed:: true
 		- 投掷：W跑着左键投掷
@@ -9,17 +8,35 @@ public:: true
 		  collapsed:: true
 			- ![image.png](../assets/image_1784119423492_0.png)
 		- 描点：前面台阶从下面跑到上面出手
-		  collapsed:: true
-			- ![image.png](../assets/image_1784119459080_0.png)
+			- ![image.png](../assets/image_1784119459080_0.png){:height 308, :width 533}
 			- ![image.png](../assets/image_1784119469794_0.png)
 	-
 	- ## L位火
+	  collapsed:: true
 		- 投掷：W+左键跳投
 		- 站位：A小楼梯拐角跳一下，之后对准台阶一个大跳上去卡住
 			- ![image.png](../assets/image_1784119660532_0.png)
 		- 描点：绿色棚子下面第一个污渍的下面
 			- ![image.png](../assets/image_1784119685510_0.png)
 			-
+	-
+	- ## 中路拖延雷火
+	  collapsed:: true
+		- 投掷：W跑着左键跳投
+		- 站位：警家
+		- 描点：从污渍上端跑到下端
+		  collapsed:: true
+			- ![image.png](../assets/image_1798170014122_0.png)
+			-
+	-
+	- ## X箱雷
+	  collapsed:: true
+		- 投掷：左键直接丢
+		- 站位：沙地贴墙
+		- 描点：第二块门框中间往右拉一点
+			- ![image.png](../assets/image_1798170071284_0.png)
+			-
+-
 - # 闪光弹
   collapsed:: true
 	- ## 清中路

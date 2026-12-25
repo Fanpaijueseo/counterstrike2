@@ -40,7 +40,6 @@ public:: true
 			- ![image.png](../assets/image_1787358717466_0.png)
 -
 - # B门烟
-  collapsed:: true
 	- ## B通小箱边（适合自助+组合闪）
 	  collapsed:: true
 		- 投掷：双键跳投
@@ -74,21 +73,27 @@ public:: true
 		  collapsed:: true
 			- ![image.png](../assets/image_1783909947143_0.png)
 	-
+	- ## B通左手
+	  collapsed:: true
+		- 投掷：蹲着，W+双键跳投
+		- 站位：左侧死点，但是是在外凸的右侧
+		- 描点：最长绿叶下面的阴影夹角
+		  collapsed:: true
+			- ![image.png](../assets/image_1795677094120_0.png)
+			-
+	-
 -
 -
 - # 狗洞烟
-  collapsed:: true
 	- ## RW——B区进攻
-	  collapsed:: true
 		- 投掷：瞄准后，蹲下跳投
 		- 站位：Apex闪光的柱子，中间污渍处
 		  collapsed:: true
 			- ![image.png](../assets/image_1783911648226_0.png)
 		- 描点：-1y的左侧横线左侧瞄准污渍后蹲下跳投
 		  collapsed:: true
-			- ![image.png](../assets/image_1783911728660_0.png){:height 331, :width 574}
+			- ![image.png](../assets/image_1783911728660_0.png){:height 314, :width 544}
 		- 备注：衔接Apex闪光——空隙右下角，下拉到污渍下面一点（别超过和下面污渍的中间)
-		  collapsed:: true
 			- ![image.png](../assets/image_1783911908557_0.png)
 		-
 -

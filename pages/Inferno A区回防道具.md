@@ -17,25 +17,25 @@
 				-
 		-
 		- ### 红信箱下丢PV烟
+		  collapsed:: true
 			- 投掷：双键跳投
 			- 描点：木板竖条最右面，上半部分中间
+			  collapsed:: true
 				- ![image.png](../assets/image_1787104504138_0.png)
 -
 - # 燃烧弹
 	- ## 忍者位
-	  collapsed:: true
 		- 投掷：双键跳投
 		- 站位：红信箱下
 		- 描点：木板第一排右侧右上角落
-		  collapsed:: true
-			- ![image.png](../assets/image_1786810624571_0.png)
+			- ![image.png](../assets/image_1786810624571_0.png){:height 308, :width 533}
 			-
 	-
 	- ## 死点火（弱火小心）
-	  collapsed:: true
 		- 投掷：左键直接丢
 		- 站位：红信箱下
 		- 描点：两个都行
+		  collapsed:: true
 			- ![image.png](../assets/image_1786811288718_0.png)
 			-
 		-

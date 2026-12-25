@@ -1,29 +1,41 @@
 public:: true
 
 - # 套餐
-  collapsed:: true
 	- ## 沙地箱子一套
-	  collapsed:: true
 		- ![image.png](../assets/image_1784041551942_0.png)
 		- ### B门展开烟
+		  collapsed:: true
 			- 投掷：直接丢
 			- 描点：狗洞上两个树叶之间
 				- ![image.png](../assets/image_1784041581104_0.png)
+		-
 		- ### 大箱火
 			- 投掷：S+双键跳投
-			- 描点：B门右侧缝隙顶端
-				- ![image.png](../assets/image_1784041630138_0.png)
+			- 描点：
+				- 蹲着描点如图尖尖
+					- ![image.png](../assets/image_1795676362160_0.png){:height 274, :width 473}
+					-
 				-
+				- B门右侧缝隙顶端
+				  collapsed:: true
+					- ![image.png](../assets/image_1784041630138_0.png)
+				-
+		-
 		- ### 进门闪光
-			- 投掷：右键跳投
-			- 描点：前图为两个钉子中间，后图为箱子线条边界
-				- ![image.png](../assets/image_1784041707422_0.png)
-				- ![image.png](../assets/image_1784041716799_0.png){:height 291, :width 503}
+		  collapsed:: true
+			- 投掷：（W+）右键跳投
+			- 描点：
+				- 蹲着描中间点前跳投
+					- ![image.png](../assets/image_1795676466579_0.png)
+				- 前图为两个钉子中间，后图为箱子线条边界
+				  collapsed:: true
+					- ![image.png](../assets/image_1784041707422_0.png)
+					- ![image.png](../assets/image_1784041716799_0.png){:height 291, :width 503}
 		-
 -
 - # 燃烧弹/手雷
+  collapsed:: true
 	- ## 大箱火各种丢法
-	  collapsed:: true
 		- ### Niko跑丢死donk
 		  collapsed:: true
 			- 投掷：跑着左键投掷
@@ -33,6 +45,7 @@ public:: true
 			- 描点：黑色横杆
 				- ![image.png](../assets/image_1784041886519_0.png)
 				-
+		-
 		- ### 沙地小竖条窗户（那个圆圆的是B通烟）
 		  collapsed:: true
 			- 投掷：双键跳投
@@ -46,6 +59,7 @@ public:: true
 				-
 	-
 	- ## 台阶+高箱火
+	  collapsed:: true
 		- 投掷：瞄好点后s到底，双键投掷
 		- 站位：沙地去往狗洞台阶顶死
 		  collapsed:: true
@@ -57,8 +71,10 @@ public:: true
 			-
 	-
 	- ## 高箱包点火
+	  collapsed:: true
 		- 投掷：双键跳投
 		- 站位：沙地前面那个柱子
+		  collapsed:: true
 			- ![image.png](../assets/image_1784042593059_0.png)
 		- 描点：地下第一个石头
 			- ![image.png](../assets/image_1784042619460_0.png){:height 308, :width 533}

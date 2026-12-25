@@ -1,7 +1,6 @@
 public:: true
 
 - # 烟雾弹
-  collapsed:: true
 	- ## Ropz展开烟（完美中间，左右均可混）
 	  collapsed:: true
 		- 投掷：直接丢
@@ -12,7 +11,6 @@ public:: true
 			-
 -
 - # 燃烧弹
-  collapsed:: true
 	- ## 近点+假门双烧火
 	  collapsed:: true
 		- 投掷：蹲着描点，后走半步投掷（差不多到中间）
@@ -26,12 +24,11 @@ public:: true
 	-
 	- ## 大箱火
 	  collapsed:: true
-		- 投掷：静步走一步直接丢，也是看跟箱子的距离
-		- 站位：和左侧箱子有段距离，但是不要看到侧边
-		- 描点：拱门尖尖/扁灯左侧
+		- 投掷：静步走一步直接丢
+		- 站位：站墙后面，视角对其箱子
+		- 描点：台灯左边斜线，从头到一半
 		  collapsed:: true
-			- ![image.png](../assets/image_1783913932687_0.png)
-		-
+			- ![image.png](../assets/image_1798175118752_0.png)
 	-
 	- ## 狙位火
 	  collapsed:: true

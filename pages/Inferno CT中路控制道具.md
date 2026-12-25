@@ -88,14 +88,11 @@ public:: true
 				-
 	-
 	- ## 侧道闪
-	  collapsed:: true
 		- ### 更方便的
-		  collapsed:: true
 			- 投掷：W+左键跳投
 			- 站位：链接第二个凹槽的后面
 			- 描点：窗户左上角最明显的地方
-			  collapsed:: true
-				- ![image.png](../assets/image_1793099732350_0.png)
+				- ![image.png](../assets/image_1793099732350_0.png){:height 291, :width 503}
 				-
 		-
 		- ### 已淘汰

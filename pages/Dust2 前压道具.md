@@ -33,13 +33,10 @@ public:: true
 			-
 -
 - # A大
-  collapsed:: true
-	- 投掷：静步走一步左键跳投
-	- 站位：厕所白墙
+	- 投掷：W跑着左键跳投
+	- 站位：厕所箱子
 	  collapsed:: true
-		- ![image.png](../assets/image_1786366239875_0.png)
-		-
-	- 描点：台阶上方棱角
+		- ![image.png](../assets/image_1798169467890_0.png)
+	- 描点：小窗右下角到路灯下面
 	  collapsed:: true
-		- ![image.png](../assets/image_1786366266180_0.png){:height 325, :width 563}
-		-
+		- ![image.png](../assets/image_1798169515200_0.png)

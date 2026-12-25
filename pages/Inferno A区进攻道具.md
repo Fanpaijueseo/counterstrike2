@@ -75,7 +75,6 @@ public:: true
 				-
 	-
 	- ## 拱门烟
-	  collapsed:: true
 		- ### VIP下台阶丢
 		  collapsed:: true
 			- 投掷：左键直接丢
@@ -85,6 +84,7 @@ public:: true
 			-
 		-
 		- ### 匪口丢
+		  collapsed:: true
 			- 投掷：左键跳投
 			- 站位：中路矮墙后
 			- 描点：头顶第一个结点和第二个结点之间
@@ -94,6 +94,7 @@ public:: true
 	- ## 草车烟
 	  collapsed:: true
 		- ### 二楼丢
+		  collapsed:: true
 			- 投掷：左键直接丢
 			- 站位：暖气片前面
 			- 描点：小花盆三个交点
@@ -150,6 +151,7 @@ public:: true
 	-
 	- ## 大坑火
 		- ### 蒙古火
+		  collapsed:: true
 			- 投掷：按住W跑着走到过绿色牌子时左键跳投
 			- 站位：二楼最后面左边
 			- 描点：绿草左下面黑白黄交界处，
@@ -157,7 +159,6 @@ public:: true
 				-
 		-
 		- ### 二楼里丢
-		  collapsed:: true
 			- 投掷：左键直接丢
 			- 站位：绿色牌子右面第三个栏杆空隙
 			  collapsed:: true
@@ -223,13 +224,16 @@ public:: true
 			  collapsed:: true
 				- ![image.png](../assets/image_1786778049698_0.png)
 			- 描点：白砖缺口处
+			  collapsed:: true
 				- ![image.png](../assets/image_1786778057297_0.png){:height 291, :width 503}
 				-
 		-
 		- ### 爆点在二楼台阶闪光
+		  collapsed:: true
 			- 投掷：双键跳投
 			- 站位：马棚下外面柱子
 			- 描点：草车最外面的石头
+			  collapsed:: true
 				- ![image.png](../assets/image_1786778132736_0.png){:height 291, :width 503}
 				-
 	-

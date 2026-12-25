@@ -45,12 +45,14 @@ public:: true
 				- ![image.png](../assets/image_1784020550965_0.png)
 				- ![image.png](../assets/image_1784020572578_0.png)
 				-
+		-
 		- ### 单向闪光
 		  collapsed:: true
 			- 投掷：左键直接丢
 			- 描点：左上方黑色方块的中间下面的裂缝
 				- ![image.png](../assets/image_1784020696190_0.png)
 				-
+		-
 		- ### 斜坡包点火
 		  collapsed:: true
 			- 投掷：左键直接丢
@@ -59,8 +61,7 @@ public:: true
 				- ![image.png](../assets/image_1784020839981_0.png)
 				-
 			- 描点：最中间大污渍的左面方框的中间的上面的小污渍
-			  collapsed:: true
-				- ![image.png](../assets/image_1784020820173_0.png)
+				- ![image.png](../assets/image_1784020820173_0.png){:height 291, :width 503}
 				-
 	-
 	- ## Dumau蝴蝶烟
@@ -85,7 +86,6 @@ public:: true
 			-
 	-
 	- ## BC教练远点烟（被糊住也能用）
-	  collapsed:: true
 		- 投掷：W+左键跳投
 		- 站位：A小双架箱子的外侧
 			- ![image.png](../assets/image_1784021264033_0.png)

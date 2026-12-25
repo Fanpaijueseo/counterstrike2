@@ -25,9 +25,7 @@ public:: true
 			-
 -
 - # 燃烧弹/手雷
-  collapsed:: true
 	- ## 包点雷火
-	  collapsed:: true
 		- 投掷：双键跳投
 		- 站位：A小门梁最左面
 		- 描点：A小箱子右端棱的白色斑点
@@ -36,19 +34,16 @@ public:: true
 			-
 	-
 	- ## A小包雷
-	  collapsed:: true
 		- 投掷：双键跳投
 		- 站位：A小门梁最左面
 		- 描点：A小上面箱子右端棱的下面交点
-		  collapsed:: true
 			- ![image.png](../assets/image_1784511123577_0.png)
 			-
 	-
 	- ## 忍者位雷
-	  collapsed:: true
 		- 投掷：左键直接丢
-		- 站位：A大斜坡箱子后面
-		- 描点：房子左端
+		- 站位：A大斜坡箱子后面（不漏A小就行）
+		- 描点：翠绿叶子和深绿叶子中间（中间那个竖着的矮叶子是树根）
 		  collapsed:: true
-			- ![image.png](../assets/image_1784517344191_0.png)
+			- ![image.png](../assets/image_1798169645754_0.png)
 			-

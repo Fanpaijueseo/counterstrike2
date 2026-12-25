@@ -26,7 +26,6 @@ public:: true
 			-
 -
 - # 瀑布烟
-  collapsed:: true
 	- ## 龙哥瀑布烟
 	  collapsed:: true
 		- 投掷：蹲着瞄准后，蹲着左键跳投
@@ -74,6 +73,17 @@ public:: true
 		- 描点：-2y的左侧线盖住数字4的横线部分（别太往左上和中下瞄）
 		  collapsed:: true
 			- ![image.png](../assets/image_1787388815746_0.png)
+			-
+	-
+	- ## 匪家楼梯挂门烟（可能中间有缝）
+	  collapsed:: true
+		- 投掷：左键跳投
+		- 站位：匪家斜坡第一个台阶
+		  collapsed:: true
+			- ![image.png](../assets/image_1798168983062_0.png)
+		- 描点：铁栏杆和小窗的交界处
+		  collapsed:: true
+			- ![image.png](../assets/image_1798169007568_0.png)
 			-
 -
 - # X箱烟

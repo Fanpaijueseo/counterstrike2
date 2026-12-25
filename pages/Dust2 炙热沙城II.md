@@ -47,5 +47,4 @@ public:: true
 			- [[Dust2 A区回防道具]]
 	-
 	- ## 前压
-	  collapsed:: true
 		- [[Dust2 前压道具]]
